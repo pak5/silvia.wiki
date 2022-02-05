@@ -11,11 +11,10 @@ This program copy files from targets to destinations in zip format.
      
   That's list of source files that program will zip and copy.
   
-  2.Now let's say you connected two pendrive that are F:\\ and G:\\
-  3.You put file silvia_target_default.txt in F:\\ and G:\\
-  4.Now if you run program it will copy your F:\file.txt and directory_with_images as zipped
-    archived into F:\\ and G:\\
+2.Now let's say you connected two pendrive that are F:\\ and G:\\
+3.You put file silvia_target_default.txt in F:\\ and G:\\
+4.Now if you run program it will copy your F:\file.txt and directory_with_images as zipped archived into F:\\ and G:\\
     
-    In simple words program recognize source files and target files and do copy files listed in 
-    source files int volumes when he found target files exists.
+In simple words program recognize source files and target files and do copy files listed in 
+source files int volumes when he found target files exists.
          
