@@ -3,7 +3,7 @@
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Please understand the above. I've create program with good intentions but it may fail. You may lost your data if use it.
-Please take care about your data. The program is more for educational purposes or use on your own rist.
+Please take care about your data. The program is more for educational purposes or use on your own risk.
 
 To understand how it works let's see example of usage :
 
@@ -28,7 +28,7 @@ source files into volumes where target files are stored.
 
 The idea is to allow user to easily configure his target and destination to backup. With silvia backup you can quickly define 
 source files with list of files/dirs to backup and very quickly define targets by simply creating empty txt files on your
-target devices. Program will work with volumes found on computer where he is run. You have to explicitly define 
+target devices. Program will work with volumes found on computer where it is run. You have to explicitly define 
 remote locations (network drives) via config files.
 
 Thanks,
