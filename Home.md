@@ -27,9 +27,9 @@ In simple words program recognize source files on top of you discs and target fi
 source files into volumes where target files are stored. 
 
 The idea is to allow user to easily configure his target and destination to backup. With silvia backup you can quickly define 
-source file with list of files/dirs to backup and very quickly define targets by simply creating empty txt files on you
+source files with list of files/dirs to backup and very quickly define targets by simply creating empty txt files on your
 target devices. Program will work with volumes found on computer where he is run. You have to explicitly define 
-remote locations (network drives) via config file.
+remote locations (network drives) via config files.
 
 Thanks,
 Paweł
